@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128px" height="128px" viewBox="0 0 128 128" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <title>Apple Health Wallet</title>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#F5F5F5"/>
+  <path d="M64 17L98 30V60C98 82 84 100 64 111C44 100 30 82 30 60V30L64 17Z" fill="#111111"/>
+  <path d="M64 78C61 78 49 71 40 62C33 55 30 48 30 42C30 33 37 27 45 27C52 27 58 31 64 39C70 31 76 27 83 27C91 27 98 33 98 42C98 48 95 55 88 62C79 71 67 78 64 78Z" fill="#D30005"/>
+  <path d="M64 66L57 54H49L46 49H60L64 56L72 40L76 49H84L81 54H74L64 66Z" fill="#FFFFFF"/>
+  <rect x="42" y="86" width="44" height="15" rx="6" fill="#FFFFFF"/>
+  <rect x="49" y="92" width="17" height="3" rx="1.5" fill="#111111"/>
+  <circle cx="78" cy="93.5" r="4" fill="#007D48"/>
+</svg>

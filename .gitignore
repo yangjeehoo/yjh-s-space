@@ -1,0 +1,136 @@
+# SafetyMonitor 루트 .gitignore — Node / iOS / AWS CDK 공통 패턴
+
+# ─── Node / pnpm ──────────────────────────────
+node_modules/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+
+# ─── TypeScript / 빌드 산출물 ─────────────────
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+.turbo/
+
+# ─── 테스트 / 커버리지 ────────────────────────
+coverage/
+.nyc_output/
+
+# ─── 환경변수 / 비밀 ──────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cer
+*.p12
+*.p8
+*.b64
+pass-cert.*
+pass-key.*
+wwdr.*
+AppleWWDR*.*
+*wallet-pass-certificate*
+*vitalguard-wallet-cert*
+*.mobileprovision
+*.provisionprofile
+credentials.json
+secrets.json
+GoogleService-Info.plist
+service-account*.json
+firebase-adminsdk*.json
+key.properties
+
+# ─── iOS / Xcode ──────────────────────────────
+xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+build/
+.swiftpm/
+Package.resolved
+Pods/
+*.ipa
+*.app
+*.xcarchive/
+*.xcresult/
+*.dSYM.zip
+*.dSYM
+ExportOptions*.plist
+Archives/
+**/Archives/
+
+# ─── AWS CDK ──────────────────────────────────
+cdk.out/
+cdk.context.json
+.cdk.staging/
+
+# ─── Flutter / Dart ───────────────────────────
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.fvm/
+build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+android/.gradle/
+android/local.properties
+android/captures/
+android/key.properties
+*.g.dart
+*.freezed.dart
+
+# ─── Python / ML (ml/) ────────────────────────
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ─── 에디터 / OS ──────────────────────────────
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+Thumbs.db
+
+# ─── Claude Code 개인 설정 ─────────────────────
+# 로컬 AI 도구 설정은 프로젝트 코드와 무관하므로 공개 저장소에서 제외
+.claude/
+.codex/
+.agents/
+
+# ─── 런타임 영속 데이터 (mock receiver SQLite + dev/cloudflared log) ──
+.runtime/
+*.sqlite
+*.sqlite-journal
+safetymonitor.db
+safetymonitor.db-shm
+safetymonitor.db-wal
+
+# ─── 검증 산출물 (Playwright MCP 스냅샷/스크린샷/콘솔 로그) ──
+.playwright-mcp/
+
+# ─── 외형 스냅샷 HTML (SingleFile 팀 공유용 정지 산출물) ──
+# 세션마다 재생성되는 일회성 공유물 — 소스 아님, 히스토리 누적 방지 (로컬 보존)
+demo/
+
+# ─── 로컬 공유/백업 산출물 ─────────────────────
+*.zip
+*.BAK

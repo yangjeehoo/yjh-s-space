@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024px" height="1024px" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <title>VitAlGuard Health Wallet Layered Icon</title>
+  <defs>
+    <linearGradient id="layer-bg" x1="162" y1="70" x2="862" y2="954" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F1F4F2"/>
+    </linearGradient>
+    <linearGradient id="layer-shield" x1="318" y1="178" x2="716" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111111"/>
+      <stop offset="1" stop-color="#2D3331"/>
+    </linearGradient>
+    <linearGradient id="layer-heart" x1="372" y1="346" x2="666" y2="622" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5A63"/>
+      <stop offset="1" stop-color="#D30005"/>
+    </linearGradient>
+  </defs>
+  <g id="Template-App-Icon-Layers" fill="none" fill-rule="evenodd">
+    <g id="1-Layer-background">
+      <rect x="0" y="0" width="1024" height="1024" rx="228" fill="url(#layer-bg)"/>
+    </g>
+    <g id="2-Layer-shield">
+      <path d="M512 122L775 219V455C775 624 670 764 512 844C354 764 249 624 249 455V219L512 122Z" fill="url(#layer-shield)"/>
+    </g>
+    <g id="3-Layer-health">
+      <path d="M512 640C497 640 410 592 347 526C294 471 270 414 270 369C270 296 321 244 389 244C443 244 482 273 512 315C542 273 581 244 635 244C703 244 754 296 754 369C754 414 730 471 677 526C614 592 527 640 512 640Z" fill="url(#layer-heart)"/>
+      <path d="M512 536L466 454H405L388 420H487L512 466L559 360L584 420H636L619 454H561L512 536Z" fill="#FFFFFF"/>
+    </g>
+    <g id="4-Layer-wallet-pass">
+      <rect x="342" y="680" width="340" height="92" rx="31" fill="#FFFFFF" opacity="0.94"/>
+      <rect x="382" y="710" width="112" height="14" rx="7" fill="#111111"/>
+      <rect x="382" y="738" width="232" height="14" rx="7" fill="#9E9EA0"/>
+      <circle cx="637" cy="726" r="23" fill="#007D48"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+# xcodegen 프로젝트 정의 — `brew install xcodegen` 후 이 폴더에서 `xcodegen generate` 실행 (선택 경로)
+name: VitAlGuard for Watch
+options:
+  bundleIdPrefix: kr.indusview
+  deploymentTarget:
+    watchOS: "10.0"
+  createIntermediateGroups: true
+targets:
+  VitAlGuard for Watch:
+    type: application
+    platform: watchOS
+    sources:
+      - Sources
+      - Assets.xcassets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yangjeehoo.vitalguard.watch
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: SupportingFiles/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SupportingFiles/VitAlGuardForWatch.entitlements
+        RECEIVER_URL_DEFAULT: "https://vitalguard-dashboard-569797426568.asia-northeast3.run.app/api/mock/vital"
+        PRODUCT_NAME: "VitAlGuard for Watch"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "4"
+        SDKROOT: watchos
